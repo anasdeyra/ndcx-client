@@ -1,0 +1,4 @@
+
+/** CabinTypeName */
+export interface CabinTypeName {
+}

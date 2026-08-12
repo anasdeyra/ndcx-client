@@ -1,0 +1,4 @@
+
+/** CheckNumber */
+export interface CheckNumber {
+}

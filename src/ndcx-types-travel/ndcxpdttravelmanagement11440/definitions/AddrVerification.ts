@@ -1,0 +1,4 @@
+
+/** AddrVerification */
+export interface AddrVerification {
+}

@@ -1,0 +1,11 @@
+import { UserPreferences } from "./UserPreferences";
+
+/**
+ * sbrPreferences
+ * @targetNSAlias `__tns__`
+ * @targetNamespace `http://xml.amadeus.com/PNRACC_21_1_1A`
+ */
+export interface SbrPreferences {
+    /** userPreferences */
+    userPreferences?: UserPreferences;
+}

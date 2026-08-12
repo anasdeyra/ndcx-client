@@ -1,0 +1,4 @@
+
+/** CarryOnAllowableBag */
+export interface CarryOnAllowableBag {
+}

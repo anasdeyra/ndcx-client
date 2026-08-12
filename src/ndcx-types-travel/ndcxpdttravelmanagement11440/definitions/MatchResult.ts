@@ -1,0 +1,4 @@
+
+/** MatchResult */
+export interface MatchResult {
+}

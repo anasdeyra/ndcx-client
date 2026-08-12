@@ -1,0 +1,4 @@
+
+/** PassengerRefs */
+export interface PassengerRefs {
+}

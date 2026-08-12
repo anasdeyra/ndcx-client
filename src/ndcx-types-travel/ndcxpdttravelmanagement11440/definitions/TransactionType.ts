@@ -1,0 +1,4 @@
+
+/** TransactionType */
+export interface TransactionType {
+}

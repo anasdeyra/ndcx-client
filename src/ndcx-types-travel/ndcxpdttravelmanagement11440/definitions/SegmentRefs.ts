@@ -1,0 +1,4 @@
+
+/** SegmentRefs */
+export interface SegmentRefs {
+}

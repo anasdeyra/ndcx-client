@@ -1,0 +1,69 @@
+{
+  "name": "ndcx-client",
+  "version": "0.1.0",
+  "description": "A TypeScript SOAP client for the Amadeus NDCX (NDC eXchange) test environment — TST_1.0 + Travel_Management",
+  "main": "./dist/cjs/index.js",
+  "types": "./dist/cjs/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "ndcx-codegen": "./bin/ndcx-codegen.cjs"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "prebuild": "npm run clean",
+    "build:cjs": "tsc -p tsconfig.cjs.json",
+    "build:esm": "tsc -p tsconfig.esm.json",
+    "build": "npm run build:cjs && npm run build:esm",
+    "typecheck": "tsc --noEmit",
+    "codegen:tst": "node bin/ndcx-codegen.cjs --wsdl \"C:/Users/anasd/Downloads/NDCX_TST_1.0/NDCX_TST_1.0_Technical.wsdl\" --out ./src/ndcx-types-tst --client-import ../index.js --operations ./bin/operations-tst.cjs",
+    "codegen:travel": "node bin/ndcx-codegen.cjs --wsdl \"C:/Users/anasd/Downloads/NDCX_TST_1.0/NDCX_PDT_Travel_Management_1.14_4.0.wsdl\" --out ./src/ndcx-types-travel --client-import ../index.js --operations ./bin/operations-travel.cjs",
+    "codegen": "npm run codegen:tst && npm run codegen:travel",
+    "test": "tsx --test tests/*.test.ts",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "keywords": [
+    "amadeus",
+    "ndcx",
+    "ndc",
+    "soap",
+    "metis",
+    "travel",
+    "flight-search",
+    "pnr",
+    "ticketing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "glob": "^13.0.6",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0",
+    "wsdl-tsclient": "^1.0.0"
+  },
+  "dependencies": {
+    "soap": "^1.9.1"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

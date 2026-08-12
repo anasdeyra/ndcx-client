@@ -1,0 +1,4 @@
+
+/** CabinTypeCode */
+export interface CabinTypeCode {
+}

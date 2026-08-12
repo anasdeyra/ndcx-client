@@ -1,0 +1,4 @@
+
+/** InventoryGuaranteeTimeLimits */
+export interface InventoryGuaranteeTimeLimits {
+}

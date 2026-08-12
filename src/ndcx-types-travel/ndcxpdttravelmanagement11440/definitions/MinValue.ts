@@ -1,0 +1,4 @@
+
+/** MinValue */
+export interface MinValue {
+}

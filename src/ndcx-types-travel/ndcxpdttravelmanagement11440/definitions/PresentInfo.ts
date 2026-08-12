@@ -1,0 +1,4 @@
+
+/** PresentInfo */
+export interface PresentInfo {
+}

@@ -1,0 +1,4 @@
+
+/** VerificationInd */
+export interface VerificationInd {
+}

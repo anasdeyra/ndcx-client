@@ -1,0 +1,4 @@
+
+/** ArrivalDateTime */
+export interface ArrivalDateTime {
+}

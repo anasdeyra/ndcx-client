@@ -1,0 +1,4 @@
+
+/** Indicators */
+export interface Indicators {
+}

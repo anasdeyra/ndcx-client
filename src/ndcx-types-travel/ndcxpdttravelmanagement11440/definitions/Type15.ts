@@ -1,0 +1,19 @@
+import { Position3 } from "./Position3";
+
+/**
+ * Type
+ * @targetNSAlias `__tns__`
+ * @targetNamespace `http://xml.amadeus.com/2010/06/Travel_OrderReshopRS_v1`
+ */
+export interface Type15 {
+    /** CodesetValueSimpleType|xs:string|minLength,maxLength */
+    Code?: string;
+    /** ProperNameSimpleType|xs:string|maxLength */
+    Definition?: string;
+    /** ProperNameSimpleType|xs:string|maxLength */
+    TableName?: string;
+    /** xs:anyURI */
+    Link?: string;
+    /** Position */
+    Position?: Position3;
+}

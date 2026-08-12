@@ -1,0 +1,4 @@
+
+/** OfferExpiration */
+export interface OfferExpiration {
+}

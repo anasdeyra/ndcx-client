@@ -1,0 +1,4 @@
+
+/** CustomerAuthStatus */
+export interface CustomerAuthStatus {
+}

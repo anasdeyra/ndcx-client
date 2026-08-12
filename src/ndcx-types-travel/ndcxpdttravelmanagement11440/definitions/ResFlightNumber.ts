@@ -1,0 +1,4 @@
+
+/** ResFlightNumber */
+export interface ResFlightNumber {
+}

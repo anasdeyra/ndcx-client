@@ -1,0 +1,4 @@
+
+/** BagCharge */
+export interface BagCharge {
+}

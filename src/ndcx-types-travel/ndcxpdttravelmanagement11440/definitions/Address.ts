@@ -1,0 +1,14 @@
+import { AddressCore } from "./AddressCore";
+import { AddressDetail } from "./AddressDetail";
+
+/**
+ * Address
+ * @targetNSAlias `__tns__`
+ * @targetNamespace `http://xml.amadeus.com/2010/06/Travel_OfferPriceRQ_v1`
+ */
+export interface Address {
+    /** AddressCore */
+    AddressCore?: AddressCore;
+    /** AddressDetail */
+    AddressDetail?: AddressDetail;
+}

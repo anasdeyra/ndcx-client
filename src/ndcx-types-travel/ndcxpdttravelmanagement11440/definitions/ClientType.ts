@@ -1,0 +1,4 @@
+
+/** ClientType */
+export interface ClientType {
+}

@@ -1,0 +1,4 @@
+
+/** PIN */
+export interface Pin {
+}

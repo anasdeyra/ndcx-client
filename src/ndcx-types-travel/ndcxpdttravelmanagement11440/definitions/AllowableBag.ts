@@ -1,0 +1,4 @@
+
+/** AllowableBag */
+export interface AllowableBag {
+}

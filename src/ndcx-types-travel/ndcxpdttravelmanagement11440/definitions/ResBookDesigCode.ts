@@ -1,0 +1,4 @@
+
+/** ResBookDesigCode */
+export interface ResBookDesigCode {
+}

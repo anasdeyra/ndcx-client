@@ -1,0 +1,4 @@
+
+/** CarryOnFree */
+export interface CarryOnFree {
+}

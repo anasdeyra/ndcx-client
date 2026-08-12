@@ -1,0 +1,4 @@
+
+/** EnrollmentStatus */
+export interface EnrollmentStatus {
+}

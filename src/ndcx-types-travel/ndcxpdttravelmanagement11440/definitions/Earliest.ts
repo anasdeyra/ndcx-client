@@ -1,0 +1,4 @@
+
+/** Earliest */
+export interface Earliest {
+}

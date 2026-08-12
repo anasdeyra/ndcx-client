@@ -1,0 +1,4 @@
+
+/** CheckedFree */
+export interface CheckedFree {
+}

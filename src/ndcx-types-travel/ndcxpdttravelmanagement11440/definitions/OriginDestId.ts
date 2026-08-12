@@ -1,0 +1,4 @@
+
+/** OriginDestID */
+export interface OriginDestId {
+}
